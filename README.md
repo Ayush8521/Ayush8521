@@ -17,7 +17,7 @@ I enjoy building practical, real‑world software solutions and continuously imp
 
 ## 🛠️ Tech Stack
 
-**Languages:** C, C++, Java, Python, JavaScript
+**Languages:** C, C++, Python, JavaScript
 **Frontend:** HTML, CSS, React (learning)
 **Backend:** Node.js, Express, Java (Spring basics)
 **Database:** MongoDB
