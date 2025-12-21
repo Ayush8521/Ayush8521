@@ -1,6 +1,6 @@
 # Hi, I'm Ayush Tiwari 👋
 
-🎓 **Computer Science Student | Aspiring Full‑Stack Developer | Open Source Enthusiast**
+🎓 **Computer Science Student | Aspiring Full‑Stack Developer | Open Source Enthusiast | C++ & DSA**
 
 I enjoy building practical, real‑world software solutions and continuously improving my skills through projects, hackathons, and open‑source contributions. My current focus is on backend development, clean system design, and scalable applications.
 
