@@ -26,21 +26,6 @@ I enjoy building practical, real‑world software solutions and continuously imp
 
 ---
 
-## 📌 Featured Projects
-
-### 💊 Smart Medicine Reminder (In Progress)
-
-A real‑world application to help users take medicines on time.
-
-* Authentication & user profiles
-* Custom reminder schedules
-* Notification system
-* Clean backend API design
-
-> *Tech:* Node.js, MongoDB, Express
-
----
-
 ## 📈 GitHub Goals
 
 * Build **1–2 strong, production‑ready projects**
